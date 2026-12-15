@@ -1,10 +1,10 @@
 # 🍱 Excess Food Management System
 
-\<p align="center">   \<b>A Web-Based Platform for Reducing Food Waste and Redistributing Surplus Food\</b> \</p>
+A Web-Based Platform for Reducing Food Waste and Redistributing Surplus Food
 
 ## 📌 Project Overview
 
-The **Excess Food Management System** is a database-driven web application developed as a 4th-semester Database Management Systems (DBMS) mini project.
+The **Excess Food Management System** is a database-driven web application developed as aDatabase Management Systems (DBMS) project.
 
 The main objective of this project is to reduce food wastage by connecting food donors with people and organizations in need of food.
 
