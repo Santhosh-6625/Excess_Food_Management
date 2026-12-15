@@ -447,8 +447,4 @@ By providing a structured platform for surplus food redistribution, the project 
 - Improved food distribution management.
 - Social responsibility and sustainable development.
 
-## 📄 License
-
-This project is intended for educational and academic purposes.
-
 Reducing Food Waste, Feeding Lives ❤️
