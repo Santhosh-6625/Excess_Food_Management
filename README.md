@@ -451,6 +451,4 @@ By providing a structured platform for surplus food redistribution, the project 
 
 This project is intended for educational and academic purposes.
 
-\<p align="center">
-&#x20; \<b>Reducing Food Waste, Feeding Lives ❤️\</b>
-\</p>
+Reducing Food Waste, Feeding Lives ❤️
